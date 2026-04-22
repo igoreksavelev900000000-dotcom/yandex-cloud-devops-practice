@@ -1,0 +1,18 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+key.json
+*.key.json
+*.pem
+
+# Ansible
+*.retry
+*.log
+inventory.yml   # если хочешь скрыть реальные IP, можно закомментировать или оставить шаблон
+
+# OS
+.DS_Store
+Thumbs.db

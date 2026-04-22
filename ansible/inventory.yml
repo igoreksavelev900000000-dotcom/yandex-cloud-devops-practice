@@ -1,0 +1,19 @@
+all:
+  hosts:
+    proxy-vm:
+      ansible_host: 111.88.243.37
+    web-vm-1:
+      ansible_host: 89.169.146.227
+    web-vm-2:
+      ansible_host: 111.88.252.129
+  vars:
+    ansible_user: igor
+    ansible_ssh_private_key_file: ~/.ssh/id_ed25519
+  children:
+    proxy:
+      hosts:
+        proxy-vm:
+    webservers:
+      hosts:
+        web-vm-1:
+        web-vm-2:
